@@ -1,0 +1,45 @@
+#social-guardian-card {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    background: rgba(16, 16, 16, 0.95);
+    color: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    z-index: 2147483647; /* 確保在最上層 */
+    font-family: sans-serif;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+    border: 1px solid #333;
+    backdrop-filter: blur(10px);
+}
+
+.sg-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+.sg-title { font-weight: bold; color: #888; font-size: 14px; }
+.sg-close { cursor: pointer; color: #666; font-size: 18px; }
+.sg-close:hover { color: #fff; }
+
+.sg-score-box { text-align: center; margin: 15px 0; }
+.sg-score { font-size: 42px; font-weight: 800; }
+.sg-score.danger { color: #FF3B30; text-shadow: 0 0 10px rgba(255, 59, 48, 0.4); }
+.sg-score.safe { color: #34C759; text-shadow: 0 0 10px rgba(52, 199, 89, 0.4); }
+
+.sg-tag {
+    background: #333; padding: 4px 12px;
+    border-radius: 20px; font-size: 12px;
+    display: inline-block; margin-top: 5px;
+}
+
+.sg-suggestion {
+    font-size: 12px; color: #aaa; line-height: 1.4;
+    background: rgba(255,255,255,0.05);
+    padding: 10px; border-radius: 6px;
+}

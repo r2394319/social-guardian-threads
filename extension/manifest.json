@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Social Guardian",
+  "version": "1.0",
+  "description": "Threads 分析器",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "https://www.threads.net/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.threads.net/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}

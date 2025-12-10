@@ -1,0 +1,5 @@
+{
+  "name": "Social Guardian DevHub",
+  "description": "Developer console for the Social Guardian project, including source code for the Python backend, Chrome Extension, and a live React-based simulation of the analysis engine.",
+  "requestFramePermissions": []
+}
